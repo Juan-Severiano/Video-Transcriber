@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Script wrapper para facilitar o uso do transcriber
+
+bundle exec ruby src/video_transcriber.rb "$@"
